@@ -1,0 +1,11 @@
+ultralytics
+sahi
+gradio
+fastapi
+uvicorn
+python-multipart
+pillow
+numpy
+pandas
+tabulate
+torch
