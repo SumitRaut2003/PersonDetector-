@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+
+# IDE and notebook
+.vscode/
+.ipynb_checkpoints/
+
+# Datasets
+dataset/
+datasets/
+raw_dataset/
+tiled_dataset/
+*.zip
+
+# Duplicate model weights
+run/weights/
+last.pt
+
+# System files
+.DS_Store
+Thumbs.db
